@@ -6,8 +6,8 @@
 
 **Angular · TypeScript · RxJS · UI/UX**
 
-Frontend developer specialized in building and modernizing enterprise applications,
-combining **development, design and user experience**.
+Building and modernizing enterprise applications while combining
+**development, design and user experience**.
 
 <br>
 
@@ -16,60 +16,127 @@ combining **development, design and user experience**.
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/sandradetena/">
-  <img src="https://img.shields.io/badge/LinkedIn-FF4F9A?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINKEDIN-FF4F9A?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
 <a href="https://tryhackme.com/p/dtena90">
-  <img src="https://img.shields.io/badge/TryHackMe-dtena90-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/TRYHACKME-DTENA90-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+# 👩‍💻 About Me
 
-```typescript
-const sandra = {
-  role: "Front-End / Angular Developer",
-  location: "Madrid, Spain",
+<div align="center">
 
-  experience: [
-    "Angular enterprise applications",
-    "Legacy application modernization",
-    "REST API integration",
-    "Responsive UI development"
-  ],
+### Development 💻 × Design 🎨 × Continuous Learning 🚀
 
-  mainStack: [
-    "Angular",
-    "TypeScript",
-    "RxJS"
-  ],
+I'm a **Front-End Developer specialized in Angular**, with professional experience
+building enterprise applications and modernizing legacy systems.
 
-  background: [
-    "Front-End Development",
-    "Graphic Design",
-    "UI/UX"
-  ],
+<br>
 
-  currentlyLearning: [
-    "Java",
-    "Spring Boot",
-    "Cybersecurity"
-  ]
-};
-```
+<table>
+<tr>
 
-💻 Professional experience with **Angular v11–17+** and modernization of legacy applications from **Angular 2 → 16+**.
+<td width="50%" valign="top">
 
-⚡ Strong focus on **TypeScript, RxJS, component architecture and REST API integration**.
+### ⚡ Angular & Front-End
 
-🏢 Experience working on enterprise projects related to **Defense, Emergency Systems and business applications**.
+<img src="https://img.shields.io/badge/Angular-v11_→_v21-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
 
-🎨 Background in **Graphic Design and UI/UX**, bringing a design-oriented approach to Front-End development.
+<br><br>
 
-🛡️ Currently expanding my knowledge in **Cybersecurity and Web Security**.
+Professional experience with **Angular, TypeScript and RxJS**, including modernization of legacy applications from **Angular 2 → 16+**.
+
+Currently working with **Angular 21** in my SecureBoard project.
+
+<br>
+
+`TypeScript` · `RxJS`
+`REST APIs` · `Responsive UI`
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎨 Design + UI/UX
+
+<img src="https://img.shields.io/badge/DEV_+_DESIGN-FF4F9A?style=for-the-badge" />
+
+<br><br>
+
+My background in **Graphic Design and UI/UX** allows me to approach Front-End development from both a **technical and visual perspective**.
+
+<br>
+
+`UI/UX` · `Graphic Design`
+`Responsive Design` · `Design Systems`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🏢 Enterprise Experience
+
+<img src="https://img.shields.io/badge/ENTERPRISE-EXPERIENCE-FF6B35?style=for-the-badge" />
+
+<br><br>
+
+Experience developing applications in complex professional environments.
+
+<br>
+
+🛩️ **Defense Systems**
+
+🚑 **Emergency Systems**
+
+📊 **Enterprise Applications**
+
+🔄 **Legacy Modernization**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🌱 Growing Beyond Front-End
+
+<img src="https://img.shields.io/badge/CURRENTLY-LEARNING-6DB33F?style=for-the-badge" />
+
+<br><br>
+
+Currently strengthening my Full-Stack and Security knowledge.
+
+<br>
+
+☕ **Java & Spring Boot**
+
+🛡️ **Web Security**
+
+🔎 **Vulnerabilities & CVEs**
+
+👾 **TryHackMe**
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+### ✨ What defines my profile?
+
+<img src="https://img.shields.io/badge/FRONT--END-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/DESIGN-UI%2FUX-FF4F9A?style=flat-square" />
+<img src="https://img.shields.io/badge/SECURITY-Learning-212C42?style=flat-square&logo=tryhackme&logoColor=white" />
+
+</div>
 
 ---
 
@@ -87,7 +154,7 @@ const sandra = {
 
 <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
 <img src="https://img.shields.io/badge/Angular_Material-DD0031?style=flat-square&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white" />
+<img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
 </p>
@@ -137,25 +204,29 @@ const sandra = {
 
 # 🌱 Currently Learning
 
-<p>
+<p align="left">
 
 <img src="https://skillicons.dev/icons?i=java,spring,linux" />
 
 </p>
 
+<p>
+
 <img src="https://img.shields.io/badge/Java-Learning-FF6B35?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/Cybersecurity-Learning-FF4F9A?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<img src="https://img.shields.io/badge/Cybersecurity-Learning-FF4F9A?style=for-the-badge" />
+
+</p>
 
 ---
 
 # 🛡️ Cybersecurity Journey
 
-I'm currently expanding my Front-End background into **Cybersecurity**, with a particular interest in **Web Security and vulnerability analysis**.
-
-### 👾 My TryHackMe
+I'm expanding my Front-End background into **Cybersecurity**, with a particular interest in **Web Security and vulnerability analysis**.
 
 <div align="center">
+
+### 👾 My TryHackMe
 
 <a href="https://tryhackme.com/p/dtena90">
   <img src="https://img.shields.io/badge/TryHackMe-dtena90-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
@@ -163,11 +234,11 @@ I'm currently expanding my Front-End background into **Cybersecurity**, with a p
 
 <br><br>
 
-**🔴 Learning by doing.**
+### 🔴 Learning by doing
 
 `Linux` · `Networking` · `Web Security` · `OWASP` · `Vulnerabilities` · `CVEs`
 
-<br>
+<br><br>
 
 ### 👉 [Visit my TryHackMe Profile](https://tryhackme.com/p/dtena90)
 
@@ -184,7 +255,7 @@ I'm currently expanding my Front-End background into **Cybersecurity**, with a p
 
 ### 🎨 Portfolio Web
 
-Personal portfolio showcasing my experience, projects and **Front-End + UI/UX** profile.
+Personal portfolio showcasing my professional experience, projects and **Front-End + UI/UX** profile.
 
 **Tech**
 
@@ -201,13 +272,13 @@ Personal portfolio showcasing my experience, projects and **Front-End + UI/UX** 
 
 ### 🛡️ SecureBoard
 
-Cybersecurity dashboard project connecting my **Front-End experience with Cybersecurity**.
+Cybersecurity dashboard connecting my **Front-End experience with Web Security**.
 
-Focused on security information and vulnerability visualization.
+A modern project focused on security information and **vulnerability / CVE visualization**.
 
 **Tech**
 
-`Angular` `TypeScript` `Cybersecurity` `CVE`
+`Angular 21` `TypeScript` `Cybersecurity` `CVE`
 
 <br>
 
@@ -237,19 +308,19 @@ Full-Stack application for discovering tattoo artists and managing tattoo portfo
 
 <td width="50%" valign="top">
 
-### 🔜 What's next?
+### 🚀 What's Next?
 
-I'm continuing to build projects combining:
+I'm continuing to create projects that bring together:
 
-**Front-End Development**
+<br>
 
-*
+💻 **Front-End Development**
 
-**UI/UX**
+🎨 **UI/UX**
 
-*
+🛡️ **Web Security**
 
-**Cybersecurity**
+<br>
 
 while strengthening my Full-Stack knowledge with **Java & Spring Boot**.
 
@@ -276,7 +347,7 @@ while strengthening my Full-Stack knowledge with **Java & Spring Boot**.
 
 ---
 
-## 📈 GitHub Activity
+# 📈 GitHub Activity
 
 <div align="center">
 
