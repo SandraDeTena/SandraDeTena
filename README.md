@@ -264,15 +264,25 @@ while strengthening my Full-Stack knowledge with **Java & Spring Boot**.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SandraDeTena&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=FF6B35&icon_color=FF4F9A&text_color=8B949E&bg_color=00000000" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SandraDeTena&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandraDeTena&layout=compact&langs_count=8&hide_border=true&title_color=FF4F9A&text_color=8B949E&bg_color=00000000" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SandraDeTena&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
 <p align="center">
-  <i>Language statistics are based on my public GitHub repositories and don't represent my professional experience level.</i>
+  <i>Language statistics are based on my public GitHub repositories and do not represent my professional skill level.</i>
 </p>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SandraDeTena&theme=tokyonight" />
+
+</div>
 
 ---
 
@@ -280,17 +290,7 @@ while strengthening my Full-Stack knowledge with **Java & Spring Boot**.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=SandraDeTena&theme=transparent&hide_border=true&ring=FF6B35&fire=FF4F9A&currStreakLabel=FF6B35" />
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SandraDeTena&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" />
+<img src="https://streak-stats.demolab.com?user=SandraDeTena&theme=tokyonight&hide_border=true" />
 
 </div>
 
