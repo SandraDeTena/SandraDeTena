@@ -31,97 +31,103 @@ Building and modernizing enterprise applications while combining
 
 <div align="center">
 
-### Development 💻 × Design 🎨 × Continuous Learning 🚀
+### 🧬 My Developer DNA
 
-I'm a **Front-End Developer specialized in Angular**, with professional experience
-building enterprise applications and modernizing legacy systems.
+<p>
+  Front-End development is my core, but my background in design and my interest in security
+  shape the way I build digital products.
+</p>
 
 <br>
 
 <table>
 <tr>
 
-<td width="50%" valign="top">
+<td width="25%" align="center" valign="top">
 
-### ⚡ Angular & Front-End
+<h3>💻 FRONT-END</h3>
 
-<img src="https://img.shields.io/badge/Angular-v11_→_v21-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/CORE-FF6B35?style=for-the-badge" />
 
 <br><br>
 
-Professional experience with **Angular, TypeScript and RxJS**, including modernization of legacy applications from **Angular 2 → 16+**.
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
 
-Currently working with **Angular 21** in my SecureBoard project.
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 
-<br>
+<img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
 
-`TypeScript` · `RxJS`
-`REST APIs` · `Responsive UI`
+<img src="https://img.shields.io/badge/REST_APIs-FF6B35?style=flat-square" />
+
+<br><br>
+
+Building modern, responsive and maintainable enterprise applications.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="25%" align="center" valign="top">
 
-### 🎨 Design + UI/UX
+<h3>🎨 DESIGN</h3>
 
-<img src="https://img.shields.io/badge/DEV_+_DESIGN-FF4F9A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MINDSET-FF4F9A?style=for-the-badge" />
 
 <br><br>
 
-My background in **Graphic Design and UI/UX** allows me to approach Front-End development from both a **technical and visual perspective**.
+<img src="https://img.shields.io/badge/UI%2FUX-FF4F9A?style=flat-square" />
 
-<br>
+<img src="https://img.shields.io/badge/Graphic_Design-FF6B35?style=flat-square" />
 
-`UI/UX` · `Graphic Design`
-`Responsive Design` · `Design Systems`
+<img src="https://img.shields.io/badge/Responsive_UI-FF4F9A?style=flat-square" />
+
+<img src="https://img.shields.io/badge/Design_Systems-FF6B35?style=flat-square" />
+
+<br><br>
+
+Combining development with usability, visual consistency and user experience.
 
 </td>
 
-</tr>
+<td width="25%" align="center" valign="top">
 
-<tr>
+<h3>🔄 MODERNIZE</h3>
 
-<td width="50%" valign="top">
-
-### 🏢 Enterprise Experience
-
-<img src="https://img.shields.io/badge/ENTERPRISE-EXPERIENCE-FF6B35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EXPERIENCE-8B5CF6?style=for-the-badge" />
 
 <br><br>
 
-Experience developing applications in complex professional environments.
+<img src="https://img.shields.io/badge/Legacy_Angular-8B5CF6?style=flat-square&logo=angular&logoColor=white" />
 
-<br>
+<img src="https://img.shields.io/badge/Refactoring-6D28D9?style=flat-square" />
 
-🛩️ **Defense Systems**
+<img src="https://img.shields.io/badge/Architecture-7C3AED?style=flat-square" />
 
-🚑 **Emergency Systems**
+<img src="https://img.shields.io/badge/Enterprise-8B5CF6?style=flat-square" />
 
-📊 **Enterprise Applications**
+<br><br>
 
-🔄 **Legacy Modernization**
+Modernizing legacy applications and evolving older Angular architectures.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="25%" align="center" valign="top">
 
-### 🌱 Growing Beyond Front-End
+<h3>🛡️ SECURITY</h3>
 
-<img src="https://img.shields.io/badge/CURRENTLY-LEARNING-6DB33F?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GROWING-212C42?style=for-the-badge" />
 
 <br><br>
 
-Currently strengthening my Full-Stack and Security knowledge.
+<img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" />
 
-<br>
+<img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" />
 
-☕ **Java & Spring Boot**
+<img src="https://img.shields.io/badge/CVEs-212C42?style=flat-square" />
 
-🛡️ **Web Security**
+<img src="https://img.shields.io/badge/Web_Security-212C42?style=flat-square" />
 
-🔎 **Vulnerabilities & CVEs**
+<br><br>
 
-👾 **TryHackMe**
+Expanding my Front-End background into Web Security and vulnerability analysis.
 
 </td>
 
@@ -130,11 +136,22 @@ Currently strengthening my Full-Stack and Security knowledge.
 
 <br>
 
-### ✨ What defines my profile?
+### ⚡ Angular Journey
 
-<img src="https://img.shields.io/badge/FRONT--END-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/DESIGN-UI%2FUX-FF4F9A?style=flat-square" />
-<img src="https://img.shields.io/badge/SECURITY-Learning-212C42?style=flat-square&logo=tryhackme&logoColor=white" />
+<img src="https://img.shields.io/badge/Professional_Angular-v11_→_16+-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+
+<img src="https://img.shields.io/badge/SecureBoard-Angular_21-FF4F9A?style=for-the-badge&logo=angular&logoColor=white" />
+
+<br><br>
+
+Professional experience with **Angular enterprise applications**, including modernization
+of legacy systems from **Angular 2 → 16+**, while currently building **SecureBoard with Angular 21**.
+
+<br>
+
+### ✨ Development × Design × Security
+
+**I build interfaces where engineering, design and usability meet.**
 
 </div>
 
